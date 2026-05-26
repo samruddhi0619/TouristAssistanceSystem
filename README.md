@@ -77,16 +77,16 @@ TouristAssistanceSystem/
 ## Project Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+![Home Page](/home.png)
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](/dashboard.png)
 
 ### Trip Planner
-![Trip Planner](screenshots/tripplanner.png)
+![Trip Planner](/tripplanner.png)
 
 ### AI Assistant
-![AI Assistant](screenshots/chatbot.png)
+![AI Assistant](/chatbot.png)
 
 ## Future Improvements
 
