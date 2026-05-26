@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+output.txt
+output2.txt
+trip_plan.pdf
